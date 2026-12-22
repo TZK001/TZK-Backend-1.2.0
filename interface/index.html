@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TZK Backend</title>
+  <link rel="icon" href="logo-petit.svg" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="logo-256.png" type="image/png" sizes="256x256">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu" aria-label="Pages">
+    <a class="marque" href="#rapide"><img src="logo.svg" alt="" width="68" height="63"><span>TZK<br>Backend</span></a>
+    <ul id="menu"></ul>
+    <div class="menu-bas">
+      <button type="button" class="lien" data-action="apropos">À propos et crédits</button>
+      <button type="button" class="lien" data-action="quitter">Quitter TZK Backend</button>
+    </div>
+  </nav>
+  <header class="etats" id="etats" aria-live="polite"></header>
+  <main id="page" tabindex="-1"></main>
+  <footer class="pied">
+    <label class="interrupteur"><input type="checkbox" id="actif"><span class="piste"></span><span id="actif-texte"></span></label>
+    <span id="compte"></span>
+    <span id="enregistre" role="status"></span>
+  </footer>
+  <dialog id="dialogue"></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
